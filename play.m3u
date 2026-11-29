@@ -1925,7 +1925,23 @@ http://013tv.com:8080/live/F33848/cbd9779b/162502.ts
 http://013tv.com:8080/live/F33848/cbd9779b/162503.ts
 
 
+#EXTINF:-1 tvg-id="CBeebies.uk@SD" group-title="Extra Movies" tvg-logo="https://www.visionplus.id/images/repository/670/493670-LOGO-m.png",CBeebies/TEST
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_84kdjuht
+https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_84kdjuht
 
+#EXTINF:-1 tvg-id="NickJrAsia.sg@SD" group-title="Extra Movies" tvg-logo="https://www.visionplus.id/images/repository/147/75147-LOGO-m.png",NickJr/TEST
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_pz6xuyqn
+https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_pz6xuyqn
+
+#EXTINF:-1 tvg-id="NickelodeonAsia.sg@SD" group-title="Extra Movies" tvg-logo="https://www.visionplus.id/images/repository/627/627-LOGO-m.png",Nickelodeon/TEST
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_2sdk0nou
+https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_2sdk0nou
 
 
 
