@@ -2075,10 +2075,20 @@ https://tv.last.biz.id/vidio/menculik/transtv.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://tv.last.biz.id/vidio/menculik/mdtv.drm
+https://tv.last.biz.id/vidio/menculik/mdtv.mpd
+
+#EXTINF:-1 tvg-id="__" group-title="Extra Movies" tvg-logo="__",4/TEST
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.vidio.com/
+#EXTVLCOPT:http-origin=https://www.vidio.com
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://tv.last.biz.id/vidio/menculik/champions5.drm
 https://tv.last.biz.id/vidio/menculik/champions5.mpd
 
-#EXTINF:-1 tvg-id="__" group-title="Extra Movies" tvg-logo="__",4/TEST
+#EXTINF:-1 tvg-id="__" group-title="Extra Movies" tvg-logo="__",5/TEST
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.vidio.com/
 #EXTVLCOPT:http-origin=https://www.vidio.com
